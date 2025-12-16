@@ -1,0 +1,360 @@
+*{
+    padding: 0%;
+margin: 0%;
+
+}
+body,html{
+    width: 100%;
+    height: 100%;
+}
+    
+header {
+  position: fixed;   
+  top: 0;            
+  left: 0;
+   width: 100%;      
+  height: 20px ; 
+   background-color: #333;
+  color: white;
+  z-index: 1000;
+ }
+main {
+  margin-top: 180px;   
+  padding: 20px;
+}
+
+ .divi{
+    display: flex;
+ }
+section {
+   background-color: white;
+}
+
+.bsr1{
+    margin-right: 2%;
+    text-align: left;
+    align-items: self-start;
+ }
+.head{
+    padding: 70px;
+    background-color: white;
+      justify-content: space-between;
+    gap: 200px;
+ }
+.abhay{
+    font-size: x-large;
+    margin-left: 90px;
+}
+ 
+ 
+
+button{
+    width: 130px;
+    font-size: large;
+     
+        border-radius: 4px;
+        margin-left: 20px;
+}
+
+  .divi1{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    margin-left: 2opx;
+}
+a{
+    text-decoration: none;
+ }
+
+select{
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    justify-content: space-between;
+    font-size: large;
+    border: 0cap;
+    color: blue;
+}
+.head .navi1 .divi1 #abr{
+    
+     font-size: x-large;
+justify-content: space-between ;
+align-content: baseline;
+gap: 20px;
+ text-align: end;}
+.abc{
+    color:white;
+    background-color: rgb(10, 10, 184);
+}
+ .sec1{
+     margin: 80px;
+    
+    align-items: center;
+ }
+ .h11{
+    
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: xxx-large;
+ }
+ .p1{
+text-align: center;
+margin-bottom: 20px;
+margin-top: 20px;
+ }
+ .p2{
+text-align: center;
+ }
+ .b1
+{
+    width: 145px;
+margin-top: 20px;
+margin-left: 455px;
+color: white;
+border-radius: 10px;
+background-color: rgb(11, 11, 174);
+}
+.div2{
+    justify-content: center;
+    gap: 40px;
+    margin-top: 90px;
+    margin-bottom: 25px;
+    text-align: center;
+    color: rgb(30, 30, 30);
+    font-weight: bolder;
+}
+.h12{
+    margin-bottom: 159px;
+    font-size: xx-large;
+    font-weight: bolder;
+}
+.b2 a{
+    background-color: white;
+    color: black;
+}
+.b2{
+    text-align: center;
+    margin-top: 15px;
+    background-color: white;
+    transform: scale(1.3);
+    cursor: pointer;
+    color: rgb(228, 234, 239);
+    transition: 0.3s;
+ 
+
+
+}
+.b2:hover {
+      background-color: #02103a; 
+      transform: scale(0.9); 
+     }
+.b3{
+    background-color: black;
+    color: white;
+ }
+ .b3:hover{
+    background-color: white;
+    color: black;
+ }
+     .b2:hover {
+      background-color: #02103a; 
+      transform: scale(0.9); }
+
+    .div2a{
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+    }
+    .p2{
+        color: rgb(62, 62, 136);
+        text-align: center;
+    }
+
+
+    .divi3{
+        margin: 30px;
+        text-align: center;
+        margin-top: 90px;
+        color: blue;
+        font-weight: bolder;
+    }
+    
+    .divi4{
+        display: flex;
+    }
+    .divi5{
+        display: flex;
+        
+    }
+    .divi6{
+        margin: 50px;
+        text-align: justify;
+        column-gap: 90px;
+    }
+    .i1{
+        margin-bottom: 20%;
+        text-align: left;
+        color: black;
+    }
+    .i2{
+        margin-bottom: 27%;
+        text-overflow: clip;
+        text-align: inline;
+        color: black;
+    }
+    /*.i1:hover {
+      background-color: #4b5b89; 
+      transform: scale(0.9); 
+    }
+    .i2:hover {
+      background-color: #4b5b89; 
+      transform: scale(0.9); 
+    }*/
+   
+      i:hover{
+        background-color: rgb(32, 5, 169);
+        color:white;
+    }
+    .i1,.i2{
+        border: 2px solid white;
+        background-color: whitesmoke;
+    }
+  
+
+
+
+
+     .divi7{
+        color: blue;
+        margin-bottom: 40px;
+      }
+      .divi7 h2{
+        text-align: center;
+      }
+     .divi7c{
+        display: flex;
+        margin-left: 2%;
+     }
+     .divi7a{
+        justify-content: left;
+        margin-top: 60px;
+        margin-left: 20px;
+      }
+.divi7b{
+    margin-top: 40px;
+}
+.divi7b div{
+    margin: 20px;
+}
+.divi7b div p{
+    color: black;
+}
+.divi7b div h1{
+ color: rgb(32, 32, 114);
+ }
+
+.divi8{
+    background-color: rgb(41, 28, 216);
+    width: device-width;
+    height: 390px;
+    color: white;
+    font-weight: 1900;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+.divi8 h1{
+    margin-top: 50px;
+    padding: 70px;
+}
+section .divi8 .b2 button{
+    background-color: rgb(16, 16, 16);
+    color: aliceblue;
+}
+.divi9{
+    text-align: center;
+    justify-content: center;
+}
+section .divi9 img{
+    width: 800px;
+    height: 800px;
+}
+.abr5{
+    margin-top:160px ;
+}
+.divi10{
+    display: flex;
+    margin: 70px;
+    margin-top: 100px;
+}
+.divi10a h3{
+    margin-bottom: 20px;
+}
+.divi10a p{
+    margin-bottom: 9px;
+}
+.divi10a img{
+    margin-right: 20px;
+}
+.divi10b{
+    display: flex;
+    flex-direction: column;
+    margin-left: 100px;
+}
+.divi10b h4{
+    color: rgb(3, 3, 65);
+    margin-bottom: 20px;
+}
+
+.divi10b a{
+ color: rgb(58, 58, 127);
+ margin-bottom: 10px;
+}
+footer{
+    text-align: center;
+    color: rgb(41, 41, 150);
+}
+
+.slider p{
+    margin-top: 5%;
+    margin-bottom: 1%;
+    text-align: center;
+    font-size: xx-larger;
+    font-weight: bold;
+}
+.slider{
+    text-align: center;
+    margin-bottom: 7%;
+}
+.slider {
+      width: 100%;
+       height: 100%;
+      margin: auto;
+      overflow: hidden;
+      border-radius: 10px;
+     }
+    .slides{
+        display: flex;
+        width: 400%;
+animation: slide 9s infinite;
+    }
+    .slides{
+        width: 100%;
+        height: 300px;
+    }
+    @keyframes slide {
+      0% {margin-left: 0;}
+      20% {margin-left: 0;}
+
+      25% {margin-left: -100%;}
+      45% {margin-left: -100%;}
+
+      50% {margin-left: -200%;}
+      70% {margin-left: -200%;}
+
+      75% {margin-left: -300%;}
+      95% {margin-left: -300%;}
+
+      100% {margin-left: -400%;}
+    }
+
+     
